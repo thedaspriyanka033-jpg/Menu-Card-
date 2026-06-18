@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamta Bhojnalaya | Premium Menu</title>
+    <style>
+        
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: white;
+            display: flex;
+            justify-content: center;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        
+        .menu-board {
+            max-width: 900px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 50px;
+            box-shadow: 0 25px 45px rgba(0,0,0,0.3);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            background: linear-gradient(to right, #f8d34d, #d4af37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            filter: drop-shadow(0 2px 10px rgba(212, 175, 55, 0.3));
+        }
+
+        header p {
+            letter-spacing: 3px;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .category {
+            margin-bottom: 20px;
+        }
+
+        .category-title {
+            font-size: 1.5rem;
+            color: #f8d34d;
+            border-left: 4px solid #f8d34d;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .col-labels {
+            font-size: 0.6rem;
+            color: #888;
+            text-transform: uppercase;
+        }
+
+        
+        .item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            transition: all 0.3s ease;
+        }
+
+        .item:hover {
+            transform: translateX(10px);
+            color: #f8d34d;
+            border-bottom: 1px solid rgba(248, 211, 77, 0.3);
+        }
+
+        .name { font-weight: 500; }
+        
+        .price-tag {
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+        }
+
+        .price-tag span {
+            display: inline-block;
+            width: 40px;
+            text-align: right;
+        }
+
+        .full-price { color: #f8d34d; margin-left: 15px; }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .thanks {
+            font-size: 1.2rem;
+            background: linear-gradient(to right, #fff, #f8d34d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: bold;
+        }
+
+        
+        @media (max-width: 600px) {
+            .menu-board { padding: 25px; }
+            header h1 { font-size: 2rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="menu-board">
+    <header>
+        <h1>Mamta Bhojnalaya</h1>
+        <p>EXPERIENCE THE TASTE OF TRADITION</p>
+    </header>
+
+    <div class="grid">
+        <div class="category">
+            <div class="category-title">PANEER <span class="col-labels">Half / Full</span></div>
+            <div class="item"><span class="name">Matar Paneer</span><div class="price-tag"><span>80</span><span class="full-price">120</span></div></div>
+            <div class="item"><span class="name">Kaju Paneer</span><div class="price-tag"><span>120</span><span class="full-price">170</span></div></div>
+            <div class="item"><span class="name">Shahi Paneer</span><div class="price-tag"><span>80</span><span class="full-price">120</span></div></div>
+            <div class="item"><span class="name">Kaju Kari</span><div class="price-tag"><span>100</span><span class="full-price">150</span></div></div>
+        </div>
+
+        <div class="category">
+            <div class="category-title">DAL <span class="col-labels">Half / Full</span></div>
+            <div class="item"><span class="name">Dal Fry</span><div class="price-tag"><span>60</span><span class="full-price">90</span></div></div>
+            <div class="item"><span class="name">Dal Tadka</span><div class="price-tag"><span>70</span><span class="full-price">100</span></div></div>
+            <div class="item"><span class="name">Dal Paneer</span><div class="price-tag"><span>70</span><span class="full-price">100</span></div></div>
+        </div>
+
+        <div class="category">
+            <div class="category-title">SABJI <span class="col-labels">Half / Full</span></div>
+            <div class="item"><span class="name">Sev Tamatar</span><div class="price-tag"><span>60</span><span class="full-price">90</span></div></div>
+            <div class="item"><span class="name">Sev Bhaji</span><div class="price-tag"><span>70</span><span class="full-price">100</span></div></div>
+            <div class="item"><span class="name">Tamatar Masala</span><div class="price-tag"><span>60</span><span class="full-price">90</span></div></div>
+            <div class="item"><span class="name">Khadi Pakoda</span><div class="price-tag"><span>60</span><span class="full-price">90</span></div></div>
+        </div>
+
+        <div class="category">
+            <div class="category-title">RICE <span class="col-labels">Half / Full</span></div>
+            <div class="item"><span class="name">Jeera Rice</span><div class="price-tag"><span>40</span><span class="full-price">60</span></div></div>
+            <div class="item"><span class="name">Masala Rice</span><div class="price-tag"><span>50</span><span class="full-price">70</span></div></div>
+            <div class="item"><span class="name">Lapeta</span><div class="price-tag"><span>60</span><span class="full-price">90</span></div></div>
+        </div>
+
+        <div class="category">
+            <div class="category-title">BREADS <span class="col-labels">Price</span></div>
+            <div class="item"><span class="name">Tawa Butter Roti</span><div class="price-tag">8</div></div>
+            <div class="item"><span class="name">Tandoori Roti</span><div class="price-tag">7</div></div>
+            <div class="item"><span class="name">Lachha Paratha</span><div class="price-tag">25</div></div>
+            <div class="item"><span class="name">Bati</span><div class="price-tag">10</div></div>
+        </div>
+
+        <div class="category">
+            <div class="category-title">EXTRAS <span class="col-labels">Price</span></div>
+            <div class="item"><span class="name">Papad Masala</span><div class="price-tag">30</div></div>
+            <div class="item"><span class="name">Dahi (Full)</span><div class="price-tag">50</div></div>
+            <div class="item"><span class="name">Water Bottle</span><div class="price-tag">20</div></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="thanks">YOU'RE THE BEST! THANKS FOR VISITING.</div>
+    </footer>
+</div>
+
+</body>
+</html>
